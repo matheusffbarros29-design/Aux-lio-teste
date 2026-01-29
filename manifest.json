@@ -1,0 +1,10 @@
+
+{
+  "name": "Meu App",
+  "short_name": "App",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00ff57",
+  "icons": []
+}

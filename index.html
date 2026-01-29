@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site .app</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#00ff57">
+</head>
+<body>
+    <h1>Site HTTPS / .app</h1>
+    <p>Este site já está pronto para HTTPS e PWA.</p>
+
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('sw.js');
+      }
+    </script>
+</body>
+</html>
